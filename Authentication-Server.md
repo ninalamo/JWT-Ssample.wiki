@@ -1,0 +1,46 @@
+### How to setup
+
+#### Appsettings
+
+```json
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Database=auth;User Id=sa;Password=someThingComplicated1234;TrustServerCertificate=True;MultiSubnetFailover=True;"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Error",
+      "Microsoft": "Warning"
+    },
+    "Debug": {
+      "LogLevel": {
+        "Default": "Information",
+        "Microsoft.Hosting": "Trace"
+      }
+    },
+    "EventSource": {
+      "LogLevel": {
+        "Default": "Warning"
+      }
+    }
+  },
+  "AllowedHosts": "*",
+  "JWT": {
+    "ValidAudience": "authserver",
+    "ValidIssuer": "authserver",
+    "Secret": "17CF4AC5-4DC6-4567-BCCE-BB6B668873B3"
+  }
+}
+
+```
+
+#### Migration EF Core
+
+```
+https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli
+```
+
+### Suggestion
+Instead of using directly IdentityServer and IdentityDbContext, make use of Onion Architecture to be able to test without worrying about database persistence.
+
+
