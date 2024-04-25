@@ -1,11 +1,11 @@
-### How to setup
+# How to setup
 
-#### Dependencies (Nuget)
+## Dependencies (Nuget)
 ```
 Microsoft.AspNetCore.Authentication.JwtBearer
 Swashbuckle.AspNetCore
 ```
-#### Code Snippets
+## Code Snippets
 ```C#
 //WeatherController.cs
 
