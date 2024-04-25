@@ -1,6 +1,6 @@
-### How to setup
+## How to setup
 
-#### Dependencies (Nuget)
+### Dependencies (Nuget)
 ```
 Microsoft.AspNetCore.Identity.EntityFrameworkCore
 Microsoft.EntityFrameworkCore.SqlServer
@@ -8,7 +8,7 @@ Microsoft.VisualStudio.Azure.Containers.Tools.Targets
 Swashbuckle.AspNetCore
 ```
 
-#### Appsettings
+### Appsettings
 
 ```json
 {
@@ -42,12 +42,12 @@ Swashbuckle.AspNetCore
 
 ```
 
-#### Migration EF Core
+### Migration EF Core
 
 ```
 https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli
 ```
 
-### Suggestion
+## Suggestion
 Instead of using directly IdentityServer and IdentityDbContext, make use of Onion Architecture to be able to test without worrying about database persistence.
 
