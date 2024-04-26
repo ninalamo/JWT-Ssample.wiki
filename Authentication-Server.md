@@ -47,7 +47,13 @@ Swashbuckle.AspNetCore
 ### Migration EF Core
 
 ```
+Migration (project / folder scaffold are subject to change)
 dotnet ef migrations add --project auth-server.service\auth-server.service.csproj --startup-project auth-server\auth-server.csproj --context auth_server.Identity.AuthContext --configuration Debug Initial --output-dir Migrations
+
+Update Database
+dotnet ef database update --project auth-server.service\auth-server.service.csproj --startup-project auth-server\auth-server.csproj --context auth_server.Identity.AuthContext --configuration Debug 20240426094836_Initial
+
+
 
 https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli
 ```
