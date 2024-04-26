@@ -3,6 +3,8 @@
 ### Dependencies (Nuget)
 ```
 Microsoft.AspNetCore.Identity.EntityFrameworkCore
+Microsoft.AspNetCore.Identity
+Microsoft.EntityFrameworkCore.Design
 Microsoft.EntityFrameworkCore.SqlServer
 Microsoft.VisualStudio.Azure.Containers.Tools.Targets
 Swashbuckle.AspNetCore
